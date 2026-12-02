@@ -39,10 +39,4 @@ Run the physics checks with Node.js 22.7 or newer:
 node --test tests/physics.test.mjs
 ```
 
-## Publish with GitHub Pages
-
-1. Put the extracted files at the repository root so `index.html` sits next to this README.
-2. In the repository, open **Settings → Pages**. Under **Build and deployment**, select **Deploy from a branch**, then **main** and **/(root)**.
-3. Once Pages publishes the site, copy its live URL and add a **Play Night Court 3D** link near the top of this README.
-
 [GitHub Pages publishing guide](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
