@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#100d18">
+    <meta name="description" content="A 60-second basketball shooting game built with vanilla JavaScript and WebGL.">
+    <title>Night Court 3D</title>
+    <link rel="icon" href="./assets/icon.png?v=3" type="image/png">
+    <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+    <main class="arcade">
+        <header class="masthead">
+            <div class="identity">
+                <img class="logo" src="./assets/icon.png" alt="" width="48" height="48">
+                <div>
+                    <h1>Night Court <span>3D</span></h1>
+                    <p>Basketball shooting arcade</p>
+                </div>
+            </div>
+            <button id="sound" class="sound" type="button" aria-pressed="true" disabled>Sound on</button>
+        </header>
+
+        <section class="game" aria-label="Basketball court">
+            <dl class="scoreboard">
+                <div><dt>Score</dt><dd id="score">00</dd></div>
+                <div><dt>Time left</dt><dd id="timer">1:00</dd></div>
+                <div><dt>Personal best</dt><dd id="best">00</dd></div>
+            </dl>
+
+            <div class="court" id="court">
+                <canvas id="scene" tabindex="-1" aria-label="3D basketball court" aria-describedby="control-guide"></canvas>
+                <canvas id="guide" aria-hidden="true"></canvas>
+                <div class="vignette" aria-hidden="true"></div>
+                <div class="feedback" id="feedback" aria-hidden="true" hidden></div>
+
+                <div class="overlay" id="overlay">
+                    <div class="round-card">
+                        <p class="tag" id="round-tag">60-second challenge</p>
+                        <h2 id="round-title">Beat the buzzer</h2>
+                        <p id="round-copy">Drag up and release to shoot. Steer left or right as you drag.</p>
+                        <dl class="results" id="results" hidden>
+                            <div><dt>Final score</dt><dd id="final-score">00</dd></div>
+                            <div><dt>Personal best</dt><dd id="final-best">00</dd></div>
+                        </dl>
+                        <button id="start" class="start" type="button" disabled>Loading court…</button>
+                    </div>
+                </div>
+            </div>
+
+            <footer class="control-guide" id="control-guide">
+                <span><strong>Aim and shoot</strong> Drag up and release</span>
+                <span><strong>Keyboard</strong> <kbd>←</kbd> <kbd>→</kbd> aim · <kbd>↑</kbd> <kbd>↓</kbd> power · <kbd>Space</kbd> shoot</span>
+            </footer>
+        </section>
+        <p class="credit">Developer: Mopedi Hlongwane <span aria-hidden="true">·</span> Stack: JavaScript + WebGL</p>
+        <div id="announcer" class="sr-only" role="status"></div>
+    </main>
+    <script type="module" src="./main.js"></script>
+</body>
+</html>
