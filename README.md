@@ -38,5 +38,3 @@ Run the physics checks with Node.js 22.7 or newer:
 ```sh
 node --test tests/physics.test.mjs
 ```
-
-[GitHub Pages publishing guide](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
