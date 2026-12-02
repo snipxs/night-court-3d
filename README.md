@@ -1,5 +1,7 @@
 # Night Court 3D
 
+**[Play Night Court 3D](https://night-court-3d.netlify.app/)**
+
 A 60-second basketball shooting arcade game built by Mopedi Hlongwane with vanilla JavaScript and WebGL. The renderer, camera math, 3D meshes, textures, and ball physics are written from scratch. The game runs as a static site with zero runtime dependencies.
 
 ![A trajectory guide lines up a shot, then the basketball arcs through the net for two points.](./assets/gameplay.gif)
